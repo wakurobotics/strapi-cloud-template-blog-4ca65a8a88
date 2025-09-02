@@ -15,7 +15,7 @@
     }
   },
   "attributes": {
-    "Title": {
+    "title": {
       "type": "string",
       "pluginOptions": {
         "i18n": {
@@ -24,7 +24,7 @@
       },
       "required": true
     },
-    "Description": {
+    "description": {
       "type": "blocks",
       "pluginOptions": {
         "i18n": {
@@ -33,7 +33,7 @@
       },
       "required": false
     },
-    "Icon": {
+    "icon": {
       "type": "media",
       "pluginOptions": {
         "i18n": {

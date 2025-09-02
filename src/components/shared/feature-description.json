@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_feature_descriptions",
+  "info": {
+    "displayName": "Feature Description",
+    "icon": "book"
+  },
+  "options": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}
